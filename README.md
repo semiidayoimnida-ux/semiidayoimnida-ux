@@ -1,14 +1,10 @@
-## About Me🌚🌆
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm jimz</h1>
 
-{
-  "Name": "SeMiji",
-  "NickName": "Doss",
-  "age": 20
-}
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-*1. Aspiring Agentic Engineer*
-*2. Made this acc for learning purposes*
-*3. Building myself*
+### `~ $ whoami`
 
-> "They don't ask much of you. They only want you to hate the things you love and to love the things you despise."
-***-Boris Pasternak***
+```text
+jimz — "keep it real"
+```
+
