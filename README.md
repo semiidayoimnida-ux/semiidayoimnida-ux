@@ -1,4 +1,3 @@
-
 <p>
   <a href="https://github.com/semiidayoimnida-ux">
     <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=semiidayoimnida-ux&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F295485387%3Fu%3D7b40dbd228e1e30abcd745c3638874f4803a4d2e%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=semiidayoimnida-ux&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F295485387%3Fu%3D7b40dbd228e1e30abcd745c3638874f4803a4d2e%26v%3D4&amp;mode=light" alt="semiidayoimnida-ux — Architectural Blueprint CAD" width="100%"></picture>
