@@ -27,6 +27,6 @@
   <a href="https://github.com/semiidayoimnida-ux"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=semiidayoimnida-ux&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=semiidayoimnida-ux&amp;skin=blueprint-cad&amp;mode=light" alt="semiidayoimnida-ux's contribution space shooter" width="100%"></picture></a>
 </p>
 
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px">"Veni, vidi, vici"</h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px">"Veni, vidi, vici"</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
