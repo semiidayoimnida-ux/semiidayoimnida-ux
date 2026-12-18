@@ -16,7 +16,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/semiidayoimnida-ux/thewholebit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=semiidayoimnida-ux&amp;skin=blueprint-cad&amp;i=0&amp;r=thewholebit&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=semiidayoimnida-ux&amp;skin=blueprint-cad&amp;i=0&amp;r=thewholebit&amp;mode=light" alt="thewholebit" width="49%"></picture></a>&nbsp;<a href="https://github.com/semiidayoimnida-ux/Dozz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=semiidayoimnida-ux&amp;skin=blueprint-cad&amp;i=1&amp;r=Dozz&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=semiidayoimnida-ux&amp;skin=blueprint-cad&amp;i=1&amp;r=Dozz&amp;mode=light" alt="Dozz" width="49%"></picture></a>
+  <a href="https://github.com/semiidayoimnida-ux/thewholebit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=semiidayoimnida-ux&amp;skin=blueprint-cad&amp;i=0&amp;r=thewholebit&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=semiidayoimnida-ux&amp;skin=blueprint-cad&amp;i=0&amp;r=thewholebit&amp;mode=light" alt="thewholebit" width="100%"></picture></a>
 </p>
 
 <p>
