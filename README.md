@@ -29,3 +29,11 @@
 <h1 align="center">"Veni, vidi, vici"</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=semiidayoimnida-ux&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F295485387%3Fu%3D7b40dbd228e1e30abcd745c3638874f4803a4d2e%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=semiidayoimnida-ux&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F295485387%3Fu%3D7b40dbd228e1e30abcd745c3638874f4803a4d2e%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="jimz technology stack" />
+</picture>
+</p>
+
